@@ -1,5 +1,7 @@
 # 学习通自动学习助手
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 基于脚本猫（ScriptCat）/ 油猴（Tampermonkey）的学习通 / 超星课程自动学习脚本。
 
 **当前版本：v4.0.1**
@@ -534,7 +536,7 @@ mock 页面用真实结构：零 `input` 的测验选项（`li.before-after` + h
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 开发约定、测试套路、合规红线 |
 | [research/](research/) | 调研：同类项目横评、真实 DOM 结构、风控与技术选型 |
 | [DISCLAIMER.md](DISCLAIMER.md) | 免责声明：使用风险、合规边界、数据处理、上游许可说明 |
-| [LICENSE](LICENSE) | MIT 许可 |
+| [LICENSE](LICENSE) | MIT + NO CLAUDE License (MITNC-1.0) |
 
 ---
 
@@ -677,7 +679,7 @@ mock 页面用真实结构：零 `input` 的测验选项（`li.before-after` + h
 
 ## 许可
 
-[MIT](LICENSE) © 2026 **mahe-404**（原始作者）、**LUgABeEEE**（v3.0.0 – v4.0.1 平台适配与可靠性改造）
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 **mahe-404**（原始作者）、**LUgABeEEE**（v3.0.0 – v4.0.1 平台适配与可靠性改造）
 
 仅供个人学习使用。使用者自行承担账号风险，平台服务条款与学校规定请自行遵守——
 本项目不提供、也不接受「绕过平台安全保护措施」的功能（详见 [合规声明](#合规声明)）。
